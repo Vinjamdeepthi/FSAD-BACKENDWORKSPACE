@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-mapping package="com.klu.HibernateEx.model">
+
+    <class name="Product" table="product">
+
+        <id name="pid" column="pid"></id>
+
+        <property name="pname"/>
+        <property name="price"/>
+
+    </class>
+
+</hibernate-mapping>
